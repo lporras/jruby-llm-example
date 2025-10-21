@@ -76,5 +76,5 @@ This is an example project for educational purposes.
 ## Resources
 
 - [JRuby Official Website](https://www.jruby.org/)
-- [RubyLLM Gem](https://rubygems.org/gems/ruby_llm)
+- [RubyLLM Gem](https://rubyllm.com/)
 - [OpenAI API Documentation](https://platform.openai.com/docs)
